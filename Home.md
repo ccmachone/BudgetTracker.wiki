@@ -1,11 +1,11 @@
-Welcome to the BudgetTracker wiki!
+#Welcome to the BudgetTracker wiki!
 
 BudgetTracker is a simple app to track an envelope-style budget.
 
-#Desired Stack 
+##Desired Stack 
 
-#When Can You Meet?
+##When Can You Meet?
 
-#Desired Features (keeping in mind there's a good chance we won't get to all of them this semester)
+##Desired Features (keeping in mind there's a good chance we won't get to all of them this semester)
 
-#Everything Else
+##Everything Else
