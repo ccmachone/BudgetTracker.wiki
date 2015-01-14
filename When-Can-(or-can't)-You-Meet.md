@@ -5,3 +5,4 @@
 ##George:
 * Monday, Wed, Fri before noon (so 11am at the latest) or
 * Tues and Thrs between 9:30 & 11:30 am and then during and after class
+* Sat if necessary
