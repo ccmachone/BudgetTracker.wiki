@@ -8,4 +8,4 @@
 * Sat if necessary
 
 ##Nick:
-How about everyone go to this link: [http://whenisgood.net/7gdx9ct]. The responses will come to me (Nick). The times I've proposed are all available holes in my schedule, and I figure we can try to whittle down a time from that.
+How about everyone go to this link: http://whenisgood.net/7gdx9ct. The responses will come to me (Nick). The times I've proposed are all available holes in my schedule, and I figure we can try to whittle down a time from that.
