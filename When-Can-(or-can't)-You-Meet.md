@@ -12,6 +12,6 @@ How about everyone go to this link: http://whenisgood.net/7gdx9ct. The responses
 
 ##Adam:
 I responded to the "when is good," however I'll put my hours here as well.
-*Mon/Wed/Fri At or before 9am (my first class starts at 10) or after 7pm
-*Tues/Thurs During or after class (I'm free anytime after class ends)
-*Sat I'm free anytime.
+* Mon/Wed/Fri At or before 9am (my first class starts at 10) or after 7pm
+* Tues/Thurs During or after class (I'm free anytime after class ends)
+* Sat I'm free anytime.
