@@ -9,3 +9,5 @@ BudgetTracker is a simple app to track an envelope-style budget.
 [Desired Features (keeping in mind there's a good chance we won't get to all of them this semester)](https://github.com/ccmachone/BudgetTracker/wiki/Desired-Features)
 
 [Everything Else] (https://github.com/ccmachone/BudgetTracker/wiki/Everything-Else)
+
+[Envisioned Schema] (https://github.com/ccmachone/BudgetTracker/wiki/Envisioned-Schema)
