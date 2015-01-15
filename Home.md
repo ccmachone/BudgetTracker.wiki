@@ -3,9 +3,6 @@ BudgetTracker is a simple app to track an envelope-style budget.
 
 [Team Deliverables](https://github.com/ccmachone/BudgetTracker/wiki/Team-Deliverables)
 
-
-
-#####Other Stuff
 [Desired Stack](https://github.com/ccmachone/BudgetTracker/wiki/Desired-Stack)
 
 [When Can You Meet?](https://github.com/ccmachone/BudgetTracker/wiki/When-Can-(or-can't)-You-Meet)
