@@ -1,8 +1,7 @@
 #Welcome to the BudgetTracker wiki!
+BudgetTracker is a simple app to track an envelope-style budget.
 
 [Team Members](https://github.com/ccmachone/BudgetTracker/wiki/Team-Members)
-
-BudgetTracker is a simple app to track an envelope-style budget.
 
 [Desired Stack](https://github.com/ccmachone/BudgetTracker/wiki/Desired-Stack)
 
