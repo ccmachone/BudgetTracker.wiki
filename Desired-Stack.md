@@ -10,7 +10,7 @@
 * I'm also willing to give anything 'new' a try. New for me would be Rails or Node/Angular.
 
 ##Adam:
-* HTML/CSS(Bootstrap)/Javascript (jQuery, Angular.js, Node.js), MySQL, MongoDB
+* HTML/CSS(Bootstrap)/Javascript (Angular.js, Node.js), MySQL or MongoDB
 * I'm familiar with Python, although I've never used it for web dev.  I'd like to learn something like Flask if we take it that direction.
 * I like the MEAN stack (MongoDB, Express, Angular.js, Node.js).  It is very powerful, and I know some tools that could auto-generate the server and client framework, with some basic code. Downside: it takes some time to get used to.
 
