@@ -4,7 +4,7 @@
 * Potentially tie in with bank accounts.  Possibly limit them to only allocate money that they have.
 * Take a picture of a receipt and associate it with multiple entries
 * Make it very easy to record spending, and have it take money from envelope/category.
-* If we can tie it to a bank account, spending that appears on the account could be automatically deducted from envelopes/categories, or at least prompt the user to choose which category it belongs to.
+* If we can tie it to a bank account, spending that appears on the account could be automatically deducted from envelopes/categories, or at least prompt the user to choose which category it belongs to.  (another option instead of having the user put his/her banking information in, would be to upload account activity sheets and then have it parse it, then the user puts each purchase into a specific category... see https://www.wellsfargo.com/help/online-banking/comma-delimited)
 * Specify whether or not you'd like unused money to "roll over" to the next month
     * Have "goal" envelopes (i.e. You want to save $20,000 for a car, each month you save $400 for the car, when you look at that envelope you see that you have $20,000 left to earn, then the next month $19,600, then the next $19,200 etc.)
 * Ability to share a budget (both read and read/write sharing)
