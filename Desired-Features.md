@@ -1,5 +1,5 @@
 * Add money to envelopes or categories.
-* * Monthly envelopes (i.e. I set aside $250 for rent each month, on the 1st of each month, BudgetTracker allocates $250 to that envelope)
+    * Monthly envelopes (i.e. I set aside $250 for rent each month, on the 1st of each month, BudgetTracker allocates $250 to that envelope)
 ** Yearly envelopes (i.e. I set aside $600 to spend during the holidays and BudgetTracker will allocate $50 to that envelope each month so that at the end of the year you have $600 in that category)
 * Potentially tie in with bank accounts.  Possibly limit them to only allocate money that they have.
 * Take a picture of a receipt and associate it with multiple entries
