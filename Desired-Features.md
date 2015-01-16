@@ -9,3 +9,4 @@
     * Have "goal" envelopes (i.e. You want to save $20,000 for a car, each month you save $400 for the car, when you look at that envelope you see that you have $20,000 left to earn, then the next month $19,600, then the next $19,200 etc.)
 * Ability to share a budget (both read and read/write sharing)
 * RESTful...especially if we want to turn this into a mobile app
+* Ability to track changes to the budget (i.e. You're married and budget with your spouse, you can see that on January 12th, your spouse entered a transaction for $10 at Walmart; or, you remember you spent about $40 at Sportsman's warehouse, then later you change it to $41.95 after finding the receipt (but you don't lose the ability to see that originally you'd put the transaction in as $40).
