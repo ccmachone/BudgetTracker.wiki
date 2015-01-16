@@ -17,4 +17,8 @@
 ##Jake:
 * HTML/CSS(Bootstrap)/Javascript (Angular.js, Node.js), MySQL, MongoDB
 * I like the MEAN stack (MongoDB, Express, Angular.js, Node.js). 
-* I would like to avoid php. Python is good but I'm not that experienced in it. 
+* I would like to avoid php. Python is good but I'm not that experienced in it.
+
+##Cameron:
+* I would like to avoid php.
+* I'll learn whatever 
