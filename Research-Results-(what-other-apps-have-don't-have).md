@@ -30,6 +30,6 @@ There are already a large number of budgeting apps in the market.  What features
 * A "purchase" goal would allow a user to select a specific item (with a specific cost) that they want to eventually purchase.  Any money left over in their categories/envelopes at the end of the month would be added to their progress towards the item they would like to purchase.  A "savings" goal could be something more nebulous, such as "save up a total of $7,000" or "save up enough to buy a house".  They would still set a target amount.
 * PUNISHMENT FOR UNDER SPENDING: With these goals in place, anytime that a user exceeds the spending limits on a category, that amount is removed from their progress towards their "purchase" or "savings" goal.  Potentially, negative changes in their progress toward this goal would appear in red on the progress bar, so that the user has visual feedback that they are getting farther from their goal.
 
-##Integration with Online Banking Systems:
+###Integration with Online Banking Systems:
 * Some applications have the ability to integrate with your online banking system, allowing for automatic adjustment of the amount of available money (so that you don't have to input it yourself)
 * May also automatically add charges to certain categories, such as a charge for "Chili's" automatically going into your "dining" category.
