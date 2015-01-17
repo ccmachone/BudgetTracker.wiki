@@ -18,6 +18,6 @@ I responded to the "when is good," however I'll put my hours here as well.
 
 ##Jake:
 I filled out the when is good that Nick set up as well.
-*Anyday after 5 is good for me. 
-*Saturday is amazingly perfect.
-*Would like to avoid daytime/morning time but I do have holes in my schedule if necessary.
+* Anyday after 5 is good for me. 
+* Saturday is amazingly perfect.
+* Would like to avoid daytime/morning time but I do have holes in my schedule if necessary.
