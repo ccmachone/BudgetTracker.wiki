@@ -2,3 +2,6 @@
 
 ####Adam:
 I'm not familiar with IRC, would that be something like google hangouts?  What did you have in mind?  --Sort of, it's more of a chat room though, no video capabilities.
+
+####Jake:
+I am in the same boat as Adam
