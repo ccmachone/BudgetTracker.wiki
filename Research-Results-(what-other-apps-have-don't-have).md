@@ -33,3 +33,6 @@ There are already a large number of budgeting apps in the market.  What features
 ###Integration with Online Banking Systems:
 * Some applications have the ability to integrate with your online banking system, allowing for automatic adjustment of the amount of available money (so that you don't have to input it yourself)
 * May also automatically add charges to certain categories, such as a charge for "Chili's" automatically going into your "dining" category.
+
+###User stories/motivation page
+* This could maybe be listed under incentives to meet goals but I was thinking a good option would be to have a motivation page.  The Dave Ramsey Show for example dedicates time to users that have become debt free.  Other users that are struggling to get out of debt use these stories as motivation. We could use this page to have users share their stories or benefits they've got from following a budget and also have some good ol' quotes that are motivating when it comes to finances, etc.
