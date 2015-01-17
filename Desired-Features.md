@@ -10,3 +10,4 @@
 * Ability to share a budget (both read and read/write sharing)
 * RESTful...especially if we want to turn this into a mobile app
 * Ability to track changes to the budget (i.e. You're married and budget with your spouse, you can see that on January 12th, your spouse entered a transaction for $10 at Walmart; or, you remember you spent about $40 at Sportsman's warehouse, then later you change it to $41.95 after finding the receipt (but you don't lose the ability to see that originally you'd put the transaction in as $40).
+* This is a long shot but a really cool idea. Have any of you heard of Acorns? It's an app that will look at your bank account for spendings and automatically invest your change. So you spend $1.70 on something it will invest $.30 for you automatically. We could take this idea and have it be saved money instead of invested money. Obviously they would need to have their bank account linked and all of that. 
