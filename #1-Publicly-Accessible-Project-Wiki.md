@@ -1,4 +1,4 @@
-###Budget Tracker Master
+###Budget Tracker
 Budget Tracking made easy !!!
 
 * This project is a GitHub project/wiki
