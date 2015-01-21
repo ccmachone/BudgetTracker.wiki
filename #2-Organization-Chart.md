@@ -1,1 +1,1 @@
-...page for deliverable 2.
+Our Organization Chart can be found [here](https://www.lucidchart.com/documents/view/7e79abac-f65b-4bbd-a24e-d921b0531665).
