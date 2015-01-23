@@ -4,9 +4,9 @@ Key Features necessary for a minimum viable product:
 * The ability to create (i.e. register) and edit a basic user account (including a "Forgot Password" feature)
 * Ability to Log In, and Log Out
 * Auto-creation of a budget when a user registers (in v2 we can add the ability to create multiple budgets)
-* The ability to add and remove envelopes from a budget 
+* The ability to create/edit envelopes and add/remove them from a budget 
     * Creating an envelope consists of a name, type [weekly, monthly], amount
-    * The user can change the budget amount for each envelope.
+    * The user can edit the name, type, and amount for each envelope after it's creation.
 * The user can create, view, edit and delete transactions (both spending and earning)
     * Transactions can be associated with an envelope
     * Transactions associated with an envelope change the "remaining balance"
