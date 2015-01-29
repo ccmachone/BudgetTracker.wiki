@@ -45,10 +45,10 @@ The scope of the first version of BudgetTracker is reasonably tight.  This preve
     * "Transactions" are associated with a given envelope, each transaction is the equivalent of putting money into/taking money out of an envelope, thereby changing the envelope's remaining balance
 
 ##3. Product Limitations
-In order to keep the first version of BudgetTracker as simply-elegant as possible, it will NOT include the following features
-* The ability to create multiple budgets.  A user cannot have a "work" budget with several envelopes, and a "home" budget with several envelopes unless the user creates two accounts- one for "work" the other for "home".
-* Offline mode.  All changes that are effected in the interface persist real-time (there is no caching/waiting until an Internet connection is available to sync).
-* The ability to "share" a budget between users.  You can't give your friend/child/parent access to view/change your budget.
+In order to keep the first version of BudgetTracker as simple and elegant as possible, the following features will be reserved for version 2.0, and will NOT be included in the initial version of our app.
+* The ability to create multiple budgets.  In future versions, a user may have a "work" budget with several envelopes, and a "home" budget with several envelopes. For version 1.0 the user would need to create two accounts- one for "work" the other for "home" to get the same functionality.
+* Offline mode.  For version 1.0, all changes that are effected in the interface persist immediately to the server (there is no caching/waiting until an Internet connection is available to sync).
+* The ability to "share" a budget between users.  For version 1.0, you can't give your friend/child/parent access to view/change your budget.
 
 ##4. Intended Audience
 BudgetTracker is intended to be simple enough that anyone that can read and use an electronic device can use it.  Due to its simple nature, BudgetTracker isn't likely to be the ideal solution for corporations or individuals requiring multiple users to have simultaneous access to the budget using separate accounts.
