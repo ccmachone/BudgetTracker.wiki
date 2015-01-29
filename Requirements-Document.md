@@ -15,9 +15,9 @@ This report consists of several sections, organized as follows:
 5. Looking Forward
 
 ##1. Background
-The original motivation behind the idea of BudgetTracker was the pain involved in keeping track of a budget with a paper/pencil.  Some of the pain points involved in the paper/pencil method included (but are not limited to): 
-* Manual calculations were required to obtain totals and remaining balances
-* The paper the budget was written on was only available in one physical location at a time
+The original motivation behind the idea of BudgetTracker was the pain involved in keeping track of a budget with a paper/pencil.  Some of the pain points involved in the paper/pencil method include (but are not limited to): 
+* Manual calculations are required to obtain totals and remaining balances
+* The paper the budget is written on is only available in one physical location at a time
 * Each month a new paper had to be made (involving transferring any remaining balances from the previous months, and creating the same basic "template" on a clean sheet of paper)
 * There was little/no privacy around the paper (anyone could look at it and see the amount budgeted)
 
