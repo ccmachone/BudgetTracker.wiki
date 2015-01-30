@@ -7,3 +7,11 @@ brew install node
 ``
 
 ###Install mongo
+``
+brew install mongodb
+``
+
+Then, you need to make a directory on your machine where the MongoDB will actually store stuff...
+```
+mkdir -p data/db/
+```
