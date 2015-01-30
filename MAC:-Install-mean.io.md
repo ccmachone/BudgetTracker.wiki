@@ -1,6 +1,9 @@
-###Install Node
+###To get things started
+If you don't have Homebrew, then you will need to figure out all of these steps on your own. Homebrew is a package manager for Mac.
 
-Go to http://nodejs.org/download/ and walk through the Mac installer. If you have Homebrew, you can use: 
+###Install Node
 ``
 brew install node
 ``
+
+###Install mongo
