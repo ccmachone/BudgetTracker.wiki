@@ -24,3 +24,4 @@ VERSION 2.0:
 * The ability for a user to create a budget (i.e. have multiple budgets)
 * Send notifications when a user is close to the limit on their envelope
 * Send occasional reports on "how much you saved" (could also include update on goals)
+* Ability to have a recurring transaction (like rent is due on the 1st of every month)
