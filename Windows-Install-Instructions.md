@@ -48,6 +48,11 @@ Open a command prompt and run mongodb by typing
 mongod
 ```
 
+Set your env type by running (replace development with production for production env).
+```
+set NODE_ENV=development
+```
+
 Open a new command prompt and navigate to the budget-tracker repo.  Start the server by typing
 ```
 grunt
