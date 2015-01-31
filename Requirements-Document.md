@@ -43,6 +43,7 @@ The scope of the first version of BudgetTracker is reasonably tight.  This preve
 * The ability to create/view/update/delete transactions against a given envelope
     * "Transactions" are defined as a "date", "payee", "amount" (amount can be positive or negative)
     * "Transactions" are associated with a given envelope, each transaction is the equivalent of putting money into/taking money out of an envelope, thereby changing the envelope's remaining balance
+* Support for a web application (accessible on both desktop and mobile) as well as a native iOS application.
 
 ##3. Product Limitations
 In order to keep the first version of BudgetTracker as simple and elegant as possible, the following features will be reserved for version 2.0, and will NOT be included in the initial version of our app.
