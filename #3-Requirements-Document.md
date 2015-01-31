@@ -1,5 +1,5 @@
 ...for deliverable 3.
 
-#Minimal Viable Product
+##Minimum Viable Product
 
-#Semester Deliverable Description
+##Semester Deliverable Description
