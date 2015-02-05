@@ -29,7 +29,28 @@ Verify that 'npm' (node package manager) is installed on your machine by typing 
 
 To install mean.io, you need a few prerequisites.
 
-#Grunt
+**Grunt**
 ```
-asdf
+npm install -g grunt-cli
 ``` 
+
+**Gulp**
+```
+npm install -g gulp
+```
+
+**Bower**
+```
+npm install -g bower
+```
+
+**mean.io**
+```
+npm install -g mean-cli
+```
+
+###
+Once you've downloaded the repo, but you should able to launch the app in a browser by navigating to into BudgetTracker/budget-tracker/ and typing ```grunt```. **Make sure you have mongo running before you start launch the app!!!** Then, navigate to the app in the browser at localhost:3000/
+
+
+
