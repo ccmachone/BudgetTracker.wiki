@@ -24,3 +24,12 @@ mongod
 ```
 from anywhere on your machine. This will start an instance of mongo...which you will need running when you start the node server below.
 
+###Installing mean.io
+Verify that 'npm' (node package manager) is installed on your machine by typing ```npm```. If you did a ```brew install node``` like described above, npm should be installed.
+
+To install mean.io, you need a few prerequisites.
+
+#Grunt
+```
+asdf
+``` 
