@@ -15,3 +15,12 @@ Then, you need to make a directory on your machine where the MongoDB will actual
 ```
 mkdir -p data/db/
 ```
+
+If you had to sudo anything up until this point, then make sure that the directory you just created (data/db/) can be modified without sudo. In other words, you may need to chmod that folder and give it permissions so you can read and write to it without sudo'ing. 
+
+You should now start mongo by running 
+```
+mongod
+```
+from anywhere on your machine. This will start an instance of mongo...which you will need running when you start the node server below.
+
