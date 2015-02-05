@@ -49,8 +49,8 @@ npm install -g bower
 npm install -g mean-cli
 ```
 
-###
-Once you've downloaded the repo, but you should able to launch the app in a browser by navigating to into BudgetTracker/budget-tracker/ and typing ```grunt```. **Make sure you have mongo running before you start launch the app!!!** Then, navigate to the app in the browser at localhost:3000/
+###Launching the app
+Once you've cloned the repo, you should able to launch the app by navigating to into budget-tracker/ and typing ```grunt```. **Make sure you have mongo running before you start launch the app!** Then, you can view the app in the browser at localhost:3000/
 
 
 
