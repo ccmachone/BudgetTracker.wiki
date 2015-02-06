@@ -65,3 +65,5 @@ For those on windows, if you get an error saying "filename too long" while using
 ```
 git config --system core.longpaths true
 ```
+
+If you randomly run into issues, doing `npm install` and/or `bower install` tends to fix things.
