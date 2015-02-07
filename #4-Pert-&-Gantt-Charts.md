@@ -1,2 +1,2 @@
-Our Pert chart can be found (here.)[https://www.lucidchart.com/documents/view/5684c5b8-3fc0-4f40-ac69-44bec0f9d27a]
-Our Gantt chart can be found (here)[http://images.colbyclark.me/BudgetTrack_Images/Gantt1.png] and (here.)[http://images.colbyclark.me/BudgetTrack_Images/Gantt2.png]
+Our Pert chart can be found [here.](https://www.lucidchart.com/documents/view/5684c5b8-3fc0-4f40-ac69-44bec0f9d27a)
+Our Gantt chart can be found [here](http://images.colbyclark.me/BudgetTrack_Images/Gantt1.png) and [here.](http://images.colbyclark.me/BudgetTrack_Images/Gantt2.png)
