@@ -8,3 +8,6 @@
 
 ###Version 2.0:
 * api/goal GET, POST/PUT, DELETE
+
+###API Endpoint Documentation (what's actually going to happen)
+Todo:Nick and Cam need to fill this in
