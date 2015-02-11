@@ -10,4 +10,4 @@ BudgetTracker is a simple app to track an envelope-style budget.
 ###Install mean.io
 [PC](https://github.com/ccmachone/BudgetTracker/wiki/API)
 
-[Mac](https://github.com/ccmachone/BudgetTracker/wiki/API)
+[Mac](https://github.com/ccmachone/BudgetTracker/wiki/Mac-install)
