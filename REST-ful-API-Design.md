@@ -22,4 +22,31 @@ All database models have 4 endpoints (Create, Read, Update, Delete). The model '
 * REQUIRES = id of an object as request parameter
 * RETURNS = 200 response if successful
 
+###REGISTER USER
+* POST /register
+* REQUIRES = json object formatted like the example below 
+* RETURNS = On success, redirects to homepage.  On failure, gives json encoded array of reasons for failure
 
+Example json register object
+
+```
+{
+	"name": "Richard Dick",
+	"email" : "budgettogetrich@gmail.com",
+  	"password" : "budget4lyfe",
+  	"confirmPassword" : "budget4lyfe",
+  	"username" : "coolest_user_ever"
+}
+```
+
+Example failed register response (list of json objects describing errors)
+
+```
+[
+    {
+        "param": "email",
+        "msg": "E-mail address is already in-use",
+        "value": "budgettogetrich@gmail.com"
+    }
+]
+```
