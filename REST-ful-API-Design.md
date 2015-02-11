@@ -1,14 +1,6 @@
-###API Endpoints (based on discussion of MVP)
-* api/register POST/PUT
-* api/login POST/PUT (or maybe GET)
-* api/user GET, POST/PUT, DELETE -- 
-* api/budget GET, POST/PUT, DELETE
-* api/envelope GET, POST/PUT, DELETE
-* api/transaction GET, POST/PUT, DELETE
+#Endpoints
 
-###Version 2.0:
-* api/goal GET, POST/PUT, DELETE
-
+All database models have these 4 endpoints (Create, Read, Update, Delete). The model 'transaction' is used in the examples below, but any of the other models (budget, envelope) can be substituted.
 
 ###CREATE
 * POST /transaction
