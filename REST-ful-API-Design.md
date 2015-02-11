@@ -10,11 +10,24 @@
 * api/goal GET, POST/PUT, DELETE
 
 
-#Transactions
 ###CREATE
 * POST /transaction
-* Requires a JSON transaction object in request body
-* Returns id of newly created object
+* REQUIRES = a JSON object in request body
+* RETURNS = id of newly created object
 
+###READ
+* GET /transaction/:id
+* REQUIRES = id of an object as request parameter (passed in through the url)
+* RETURNS = JSON encoded object
+
+###UPDATE
+* PUT /transaction/:id
+* REQUIRES = id of an object as request parameter, and JSON object in request body
+* RETURNS = 200 response if successful
+
+###DELETE
+* DELETE /transaction/:id
+* REQUIRES = id of an object as request parameter
+* RETURNS = 200 response if successful
 
 
