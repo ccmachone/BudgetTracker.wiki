@@ -22,6 +22,8 @@ All database models have 4 endpoints (Create, Read, Update, Delete). The model '
 * REQUIRES = id of an object as request parameter
 * RETURNS = 200 response if successful
 
+
+
 #Other Endpoints
 ###REGISTER USER
 * POST /register
