@@ -86,3 +86,7 @@ All database models have 4 endpoints (Create, Read, Update, Delete). The model '
             "redirect": false
         }
 ```
+
+###OAuths
+* GET /auth/facebook
+* GET /auth/google
