@@ -50,3 +50,35 @@ Example failed register response (list of json objects describing errors)
     }
 ]
 ```
+
+###LOGIN USER
+* POST /login
+* REQUIRES = json object formatted like the example below
+* RETURNS = json user object on success (200 status code), Unauthorized on failure (401 status code) 
+
+Example of login object
+
+```
+{
+	"email" : "budgettogetrich@gmail.com",
+  	"password" : "budget4lyfe"
+}
+```
+
+Successful response for login
+```
+{
+    "user": {
+        "_id": "54dabb77b3aa32d4145238af",
+        "name": "Richard Dick",
+        "email": "budgettogetrich@gmail.com",
+        "username": "coolest_user_ever",
+        "__v": 0,
+        "provider": "local",
+        "roles": [
+            "authenticated"
+        ]
+    },
+    "redirect": false
+}
+```
