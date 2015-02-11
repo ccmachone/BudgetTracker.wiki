@@ -58,12 +58,10 @@ All database models have 4 endpoints (Create, Read, Update, Delete). The model '
 
   Example of login object
 
-        ```
         {
         	"email" : "budgettogetrich@gmail.com",
           	"password" : "budget4lyfe"
         }
-        ```
 
   Successful response for login
 
