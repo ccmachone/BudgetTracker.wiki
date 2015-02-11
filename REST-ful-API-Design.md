@@ -1,4 +1,4 @@
-#Endpoints
+#CRUD Endpoints
 
 All database models have 4 endpoints (Create, Read, Update, Delete). The model 'transaction' is used in the examples below, but any of the other models (budget, envelope) can be substituted.
 
@@ -22,6 +22,7 @@ All database models have 4 endpoints (Create, Read, Update, Delete). The model '
 * REQUIRES = id of an object as request parameter
 * RETURNS = 200 response if successful
 
+#Other Endpoints
 ###REGISTER USER
 * POST /register
 * REQUIRES = json object formatted like the example below 
