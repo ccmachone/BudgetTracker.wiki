@@ -29,7 +29,7 @@ All database models have 4 endpoints (Create, Read, Update, Delete). The model '
 
   Example json register object
 
-        ```
+```
         {
         	"name": "Richard Dick",
         	"email" : "budgettogetrich@gmail.com",
@@ -37,11 +37,11 @@ All database models have 4 endpoints (Create, Read, Update, Delete). The model '
           	"confirmPassword" : "budget4lyfe",
           	"username" : "coolest_user_ever"
         }
-        ```
+```
 
   Example failed register response (list of json objects describing errors)
 
-        ```
+```
         [
             {
                 "param": "email",
@@ -49,7 +49,7 @@ All database models have 4 endpoints (Create, Read, Update, Delete). The model '
                 "value": "budgettogetrich@gmail.com"
             }
         ]
-        ```
+```
 
 ###LOGIN USER
 * POST /login
@@ -58,13 +58,16 @@ All database models have 4 endpoints (Create, Read, Update, Delete). The model '
 
   Example of login object
 
+```
         {
         	"email" : "budgettogetrich@gmail.com",
           	"password" : "budget4lyfe"
         }
+```
 
   Successful response for login
 
+```
         {
             "user": {
                 "_id": "54dabb77b3aa32d4145238af",
@@ -79,3 +82,4 @@ All database models have 4 endpoints (Create, Read, Update, Delete). The model '
             },
             "redirect": false
         }
+```
