@@ -8,8 +8,6 @@ This will execute our custom tests, as well as other tests that mean.io created 
 
 Our tests are located in ```budget-tracker/packages/custom/budget/tests/budget.test.js```.
 
-There is currently one test (save and delete transaction). But more will later this week
-***
-.
+There is currently one test (save and delete transaction). But more will be added this week.
 
 
