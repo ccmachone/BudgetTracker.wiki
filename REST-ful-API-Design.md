@@ -9,8 +9,8 @@
 ###Version 2.0:
 * api/goal GET, POST/PUT, DELETE
 
-
-##Transactions 
+#
+###Transactions
 ###CREATE
 * POST /transaction
 * Requires a JSON transaction object in request body
