@@ -10,14 +10,11 @@
 * api/goal GET, POST/PUT, DELETE
 
 
-#Endpoints
-
 ##Transactions 
-
 ###CREATE
-
 * POST /transaction
-* Requires a JSON transaciton object in request body
+* Requires a JSON transaction object in request body
 * Returns id of newly created object
+
 
 
