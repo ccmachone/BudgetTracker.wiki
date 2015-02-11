@@ -1,6 +1,6 @@
 #Endpoints
 
-All database models have these 4 endpoints (Create, Read, Update, Delete). The model 'transaction' is used in the examples below, but any of the other models (budget, envelope) can be substituted.
+All database models have 4 endpoints (Create, Read, Update, Delete). The model 'transaction' is used in the examples below, but any of the other models (budget, envelope) can be substituted.
 
 ###CREATE
 * POST /transaction
