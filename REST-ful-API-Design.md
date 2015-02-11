@@ -67,7 +67,6 @@ All database models have 4 endpoints (Create, Read, Update, Delete). The model '
 
   Successful response for login
 
-        ```
         {
             "user": {
                 "_id": "54dabb77b3aa32d4145238af",
@@ -82,4 +81,3 @@ All database models have 4 endpoints (Create, Read, Update, Delete). The model '
             },
             "redirect": false
         }
-        ```
