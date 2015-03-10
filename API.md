@@ -23,6 +23,43 @@ All database models have 4 endpoints (Create, Read, Update, Delete). The model '
 * RETURNS = 200 response if successful
 
 
+### Get all envelopes for budget
+* GET /envelopes/:budgetId
+* returns list of envelopes
+
+```
+[
+    {
+        "_id": "54ff81ace7fec44828cdd34d",
+        "budgetId": "54ff55b55b9b572c0cac3d87",
+        "name": "Groceries",
+        "budgetAmount": 100,
+        "currentAmount": 100,
+        "__v": 0
+    },...
+]
+```
+
+
+### Get all transactions for envelope
+* GET /transactions /:envelopeId
+* returns list of transactions
+
+```
+[
+    {
+        "_id": "54ff7ad2fd8b32fc13cec3d6",
+        "envelopeId": "54ff7a5ffd8b32fc13cec3d4",
+        "amount": 10,
+        "entity": "no clue",
+        "type": "sometype",
+        "__v": 0,
+        "createdOn": "2015-03-10T23:14:26.971Z",
+        "occuredOn": "2015-03-10T23:14:26.970Z"
+    },...
+]
+```
+
 
 #Other Endpoints
 ###REGISTER USER
