@@ -37,6 +37,28 @@ All database models have 4 endpoints (Create, Read, Update, Delete). The model '
 * RETURNS = 200 response if successful
 
 
+### Get all budgets for user
+* GET /budgets/
+* returns list of budgets (should only have 1 for now)
+
+```
+[
+    {
+        "_id": "5501eb0253682c6c1cbf62b0",
+        "name": "cameron",
+        "frequency": "monthly",
+        "__v": 0,
+        "envelopes": [],
+        "participants": [
+            "54ff4e2ada8ae93c119ac0ad"
+        ],
+        "owners": [
+            "54ff4e2ada8ae93c119ac0ad"
+        ]
+    }
+]
+```
+
 ### Get all envelopes for budget
 * GET /envelopes/:budgetId
 * returns list of envelopes
