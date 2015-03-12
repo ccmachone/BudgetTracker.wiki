@@ -6,15 +6,17 @@ All database models have 4 endpoints (Create, Read, Update, Delete). The model '
 * POST /transaction
 * REQUIRES = a JSON object in request body
 * RETURNS = id of newly created object
-'''
+
+
 {
-	"name":"my first budget",
-	"owners": [1],
-	"participants":[1],
-	"envelopes":[1,2,3,4,5],
-	"frequency": "monthly"
+"name":"my first budget",
+"owners": [1],
+"participants":[1],
+"envelopes":[1,2,3,4,5],
+"frequency": "monthly"
 }
-'''
+
+
 ###READ
 * GET /transaction/:id
 * REQUIRES = id of an object as request parameter (passed in through the url)
