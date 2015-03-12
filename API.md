@@ -37,7 +37,7 @@ All database models have 4 endpoints (Create, Read, Update, Delete). The model '
 * RETURNS = 200 response if successful
 
 
-### Get all budgets for user
+### Get all budgets for currently logged in user
 * GET /budgets/
 * returns list of budgets (should only have 1 for now)
 
