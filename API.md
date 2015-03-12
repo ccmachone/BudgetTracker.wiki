@@ -1,34 +1,38 @@
 #CRUD Endpoints
 
-All database models have 4 endpoints (Create, Read, Update, Delete). The model 'transaction' is used in the examples below, but any of the other models (budget, envelope, profile) can be substituted.  You must be logged in in order to gain access to the end points.
+All database models have 4 endpoints (Create, Read, Update, Delete). The model 'budget' is used in the examples below, but any of the other models (transaction, envelope, profile) can be substituted.  You must be logged in in order to gain access to the end points.
 
 ###CREATE
-* POST /transaction
+* POST /budget
 * REQUIRES = a JSON object in request body
 * RETURNS = id of newly created object
 
+```
+# Example of url to post
+  localhost:3000/budget
 
+# Example of request body when creating a new budget object
 {
-"name":"my first budget",
-"owners": [1],
-"participants":[1],
-"envelopes":[1,2,3,4,5],
-"frequency": "monthly"
+	"name":"my first budget",
+	"owners": [1],
+	"participants":[1],
+	"envelopes":[1,2,3,4,5],
+	"frequency": "monthly"
 }
-
+```
 
 ###READ
-* GET /transaction/:id
+* GET /budget/:id
 * REQUIRES = id of an object as request parameter (passed in through the url)
 * RETURNS = JSON encoded object
 
 ###UPDATE
-* PUT /transaction/:id
-* REQUIRES = id of an object as request parameter, and JSON object in request body
+* PUT /budget/:id
+* REQUIRES = id of an object as request parameter, and JSON object in request body (see example JSON object from CREATE)
 * RETURNS = 200 response if successful
 
 ###DELETE
-* DELETE /transaction/:id
+* DELETE /budget/:id
 * REQUIRES = id of an object as request parameter
 * RETURNS = 200 response if successful
 
