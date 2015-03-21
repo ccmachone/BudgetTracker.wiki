@@ -1,1 +1,1 @@
-Our Test Plan and Specification Document can be found [here.](https://docs.google.com/document/d/1b80dNzDpotKe240SfiC43JhMh6j9tjFDs5aMuqDGcJY/edit?usp=sharing)
+Our Test Plan and Specification can be found [here.](https://docs.google.com/document/d/1b80dNzDpotKe240SfiC43JhMh6j9tjFDs5aMuqDGcJY/edit?usp=sharing)
