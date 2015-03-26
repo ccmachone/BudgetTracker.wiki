@@ -1,1 +1,1 @@
-...for deliverable 7.
+As instructed, our team performed the code review.
