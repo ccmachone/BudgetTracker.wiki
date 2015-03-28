@@ -1,1 +1,1 @@
-As instructed, our team performed the code review.
+As instructed, our team performed 50 minutes of code review and 10 minutes of post-mortem.
