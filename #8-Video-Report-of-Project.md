@@ -1,1 +1,1 @@
-...for deliverable 8.
+Our video report can be found [here.](https://drive.google.com/file/d/0B2PVXtdQHg0aWHRqMXRWUzctc0E/view?usp=sharing)
